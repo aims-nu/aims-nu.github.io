@@ -78,7 +78,8 @@ the Licensee shall not:
 
 When introducing the Software to another medical institution or
 organisation, please refer them to the official distribution page
-instead of giving them a copy.
+instead of giving them a copy (so that the latest version and
+safety-related notices reach every user reliably).
 
 --------------------------------------------------------------------
 5. No Warranty

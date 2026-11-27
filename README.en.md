@@ -2,7 +2,7 @@
 
 # AIMS-ν (AIMS-nu) Anesthesia Record System
 
-This repository distributes AIMS-ν, an anesthesia record application for Windows PCs in the operating room.
+This repository distributes AIMS-ν, a free anesthesia record application for Windows PCs in the operating room.
 
 - **About and download**: https://aims-nu.github.io/
 - **Distribution files**: [Releases](https://github.com/aims-nu/aims-nu.github.io/releases/latest) of this repository

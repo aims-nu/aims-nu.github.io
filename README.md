@@ -2,7 +2,7 @@
 
 # AIMS-ν（AIMS-nu）麻酔記録システム
 
-手術室の Windows PC で動く麻酔記録アプリ AIMS-ν の配布用のリポジトリです。
+手術室の Windows PC で動く麻酔記録アプリ AIMS-ν（フリーソフト）の配布用のリポジトリです。
 
 - **紹介とダウンロード**: https://aims-nu.github.io/
 - **配布ファイル**: このリポジトリの [Releases](https://github.com/aims-nu/aims-nu.github.io/releases/latest)

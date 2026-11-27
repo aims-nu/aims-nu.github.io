@@ -77,7 +77,7 @@ Open the application and follow "Getting Started (Quick Start Guide)" in **Help 
 3. Check the destination and "current version → new version" shown, then type `Y`.
 4. Each PC is updated the next time it is started from the desktop shortcut. PCs in use can also be updated.
 
-Changes in each version are listed in [CHANGELOG.md](CHANGELOG.md) (Japanese only). How to return to the previous version if a problem occurs is described in Chapter C of "Installation and Update Manual".
+Changes in each version are listed in [CHANGELOG.en.md](CHANGELOG.en.md). How to return to the previous version if a problem occurs is described in Chapter C of "Installation and Update Manual".
 
 ## Feedback and bug reports
 

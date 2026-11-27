@@ -1,0 +1,200 @@
+====================================================================
+AIMS-nu SOFTWARE LICENSE AGREEMENT
+====================================================================
+
+Copyright (C) 2025-2026 Hiroshi Makazu. All rights reserved.
+
+Last revised: 20 September 2026
+
+This is an English translation provided for convenience only. In the
+event of any discrepancy between this translation and the Japanese
+original (LICENSE.txt), the Japanese original shall prevail.
+
+This License Agreement (the "Agreement") governs the use of the
+software "AIMS-nu" (the "Software") provided by Hiroshi Makazu (the
+"Developer"). By installing, copying or using the Software, the user
+(the "Licensee") is deemed to have agreed to all provisions of this
+Agreement. If you do not agree, do not use the Software.
+
+--------------------------------------------------------------------
+1. Definitions
+--------------------------------------------------------------------
+1.1 "Software" means the executables, launchers, installer,
+    configuration files, bundled data (manuals, the medical knowledge
+    base, icons, SVG assets, search indexes, the K-code master, and
+    the like) and accompanying documentation, but excludes the
+    third-party software referred to in Article 8.
+1.2 "Licensed Institution" means the medical institution or other
+    organisation to which the Developer has granted the right to use
+    the Software and to which the Licensee belongs.
+
+--------------------------------------------------------------------
+2. Copyright
+--------------------------------------------------------------------
+2.1 All copyright and other intellectual property rights in the
+    Software belong to the Developer. This Agreement grants a licence
+    to use the Software; it does not transfer or assign any rights.
+2.2 The Software is protected by copyright law and international
+    treaties.
+
+--------------------------------------------------------------------
+3. Grant of Licence
+--------------------------------------------------------------------
+Subject to compliance with this Agreement, the Developer grants the
+Licensee a non-exclusive, non-transferable licence to:
+
+3.1 install and use the Software on as many terminals as necessary
+    for business purposes within the Licensed Institution;
+3.2 make copies of the Software as necessary for backup purposes;
+3.3 freely use, at the responsibility of the Licensee and the
+    Licensed Institution, the anaesthesia records and other outputs
+    produced with the Software. Rights in such outputs belong to the
+    Licensee or the Licensed Institution, and the Developer asserts
+    no rights over them.
+
+--------------------------------------------------------------------
+4. Restrictions
+--------------------------------------------------------------------
+Without the Developer's prior written consent (including by e-mail),
+the Licensee shall not:
+
+4.1 redistribute, transfer, lend, distribute, publicly transmit or
+    sublicense the Software to any third party;
+4.2 modify, adapt or create derivative works of the Software;
+4.3 reverse engineer, decompile or disassemble the Software, except
+    as provided in Article 8.3 and except where expressly permitted
+    by applicable law;
+4.4 remove or alter any copyright or other proprietary notice
+    contained in the Software;
+4.5 allow any third party outside the Licensed Institution to use
+    the Software.
+
+--------------------------------------------------------------------
+5. No Warranty
+--------------------------------------------------------------------
+5.1 The Software is provided "AS IS". The Developer makes no
+    warranty of any kind, express or implied, including merchant-
+    ability, fitness for a particular purpose, non-infringement, or
+    the accuracy, completeness or continuity of operation.
+5.2 The Developer does not warrant that the Software is free of
+    defects or that all defects will be corrected.
+
+--------------------------------------------------------------------
+6. Medical Status and Responsibility
+--------------------------------------------------------------------
+6.1 The Software is a record-keeping and clerical support tool for
+    producing anaesthesia records and viewing related information.
+    It has not been designed, manufactured or certified as a medical
+    device program intended for the diagnosis, treatment or
+    prevention of disease.
+6.2 All information displayed, calculated or suggested by the
+    Software (including but not limited to dosages, predicted plasma
+    and effect-site concentrations, cost calculations, the contents
+    of the medical knowledge base, pre-operative drug cessation
+    assessments and generative-AI output) is for reference only, and
+    its accuracy, currency and completeness are not guaranteed.
+6.3 All clinical judgements and all treatment of patients are the
+    responsibility of the Licensee as a healthcare professional, and
+    the Developer bears no liability whatsoever in this regard.
+6.4 The Licensee shall verify the contents of records produced by
+    the Software before finalising and storing them.
+
+--------------------------------------------------------------------
+7. Limitation of Liability
+--------------------------------------------------------------------
+7.1 The Developer shall not be liable for any damages arising from
+    the use or inability to use the Software (including but not
+    limited to loss or corruption of data, lost profits,
+    interruption of clinical care, or claims by third parties),
+    whether based on contract, tort or any other legal theory.
+7.2 Article 7.1 does not apply to damages caused by the Developer's
+    wilful misconduct or gross negligence.
+7.3 The Licensee shall make regular backups of the data handled by
+    the Software at its own responsibility.
+
+--------------------------------------------------------------------
+8. Third-Party Software
+--------------------------------------------------------------------
+8.1 The Software includes third-party open-source software licensed
+    by their respective rights holders. A list of such software,
+    together with the applicable licence terms and copyright
+    notices, is set out in the bundled file
+    "THIRD_PARTY_NOTICES.txt".
+8.2 The terms of the applicable third-party licences, and not this
+    Agreement, govern such third-party software.
+8.3 The Software includes software licensed under the GNU Lesser
+    General Public License (GNU LGPL). To the extent necessary for
+    the Licensee to modify such LGPL-covered portions and to combine
+    the modified version with the Software for its own use, the
+    restrictions in Articles 4.2 and 4.3 do not apply. Information
+    on how to obtain the source code of those LGPL-covered portions
+    is set out in "THIRD_PARTY_NOTICES.txt".
+
+--------------------------------------------------------------------
+9. Personal and Patient Information
+--------------------------------------------------------------------
+9.1 The Software stores data on terminals under the Licensee's
+    control or on file shares within the Licensed Institution. The
+    Developer does not access patient information handled by the
+    Licensee through the Software.
+9.2 Management, access control, retention and disposal of patient
+    information are the responsibility of the Licensee and the
+    Licensed Institution, in accordance with the institution's
+    rules and applicable law.
+9.3 Where an external service (such as Google Gemini) is selected
+    for the generative-AI features, content transmitted to that
+    service is handled under that service's terms of use and privacy
+    policy. Whether to transmit patient information is a decision
+    made at the responsibility of the Licensee and the Licensed
+    Institution.
+
+--------------------------------------------------------------------
+10. Support and Updates
+--------------------------------------------------------------------
+10.1 The Developer is under no obligation to provide support,
+     maintenance or updated versions of the Software.
+10.2 Where an updated version is provided, this Agreement applies to
+     that version unless otherwise stated.
+
+--------------------------------------------------------------------
+11. Term and Termination
+--------------------------------------------------------------------
+11.1 If the Licensee breaches this Agreement, the Developer may
+     terminate this Agreement without notice.
+11.2 On termination, the Licensee shall immediately cease using the
+     Software and all copies of it and shall delete them. This does
+     not affect the retention and use of anaesthesia records and
+     other outputs already produced.
+
+--------------------------------------------------------------------
+12. Future Licence Changes
+--------------------------------------------------------------------
+12.1 The Developer may in future release all or part of the Software
+     under an open-source licence or other terms.
+12.2 The Developer, as copyright holder, reserves the right to
+     provide the Software to third parties under terms different
+     from this Agreement.
+12.3 This Article does not affect the validity of this Agreement as
+     it applies to versions already distributed.
+
+--------------------------------------------------------------------
+13. Governing Law and Jurisdiction
+--------------------------------------------------------------------
+13.1 This Agreement is governed by and construed in accordance with
+     the laws of Japan.
+13.2 The district court having jurisdiction over the Developer's
+     place of residence shall have exclusive jurisdiction of first
+     instance over any dispute relating to this Agreement.
+
+--------------------------------------------------------------------
+14. Amendment
+--------------------------------------------------------------------
+The Developer may amend this Agreement when providing an updated
+version. The amended terms are deemed accepted by the Licensee upon
+use of that updated version.
+
+--------------------------------------------------------------------
+Contact
+--------------------------------------------------------------------
+  Hiroshi Makazu
+  aims.nu.support@gmail.com

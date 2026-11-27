@@ -1,0 +1,65 @@
+/* Hallmark · genre: editorial · macrostructure: Long Document · theme: custom
+ * vibe: "quiet clinical paper, ink-blue, theatre-green accent"
+ * paper oklch(97.5% 0.008 95) · accent oklch(48% 0.07 190) teal
+ * display: Shippori Mincho · body: Noto Sans JP
+ * axes: light / high-contrast-serif / chromatic-other (teal)
+ */
+:root {
+  color-scheme: light dark;
+
+  --color-paper: oklch(97.5% 0.008 95);
+  --color-paper-2: oklch(94.5% 0.010 95);
+  --color-ink: oklch(24% 0.025 250);
+  --color-ink-2: oklch(42% 0.020 250);
+  --color-rule: oklch(86% 0.012 95);
+  --color-accent: oklch(48% 0.070 190);
+  --color-accent-ink: oklch(98% 0.010 190);
+  --color-caution: oklch(52% 0.130 45);
+  --color-caution-wash: oklch(95% 0.030 60);
+  --color-focus: oklch(55% 0.150 250);
+
+  --font-display: "Shippori Mincho", "Yu Mincho", "Hiragino Mincho ProN", serif;
+  --font-body: "Noto Sans JP", "Yu Gothic UI", "Hiragino Sans", system-ui, sans-serif;
+  --font-mono: ui-monospace, "Cascadia Mono", Consolas, monospace;
+
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.375rem;
+  --text-2xl: 1.75rem;
+  --text-display: clamp(2.25rem, 1.6rem + 3.2vw, 3.75rem);
+
+  --space-2xs: 0.25rem;
+  --space-xs: 0.5rem;
+  --space-sm: 0.75rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2.5rem;
+  --space-2xl: 4rem;
+  --space-3xl: 6rem;
+
+  --measure: 40rem;
+  --radius-sm: 4px;
+  --rule-hair: 1px;
+
+  --ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --ease-in: cubic-bezier(0.5, 0, 0.75, 0);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast: 120ms;
+  --dur-base: 200ms;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --color-paper: oklch(20% 0.015 250);
+    --color-paper-2: oklch(25% 0.018 250);
+    --color-ink: oklch(93% 0.010 95);
+    --color-ink-2: oklch(76% 0.012 95);
+    --color-rule: oklch(35% 0.015 250);
+    --color-accent: oklch(76% 0.080 190);
+    --color-accent-ink: oklch(20% 0.020 220);
+    --color-caution: oklch(78% 0.110 60);
+    --color-caution-wash: oklch(28% 0.040 50);
+    --color-focus: oklch(75% 0.130 250);
+  }
+}

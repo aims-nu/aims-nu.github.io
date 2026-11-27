@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="ja" data-lang="ja" data-title-ja="AIMS-ν 麻酔記録システム" data-title-en="AIMS-ν Anesthesia Record System">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AIMS-ν 麻酔記録システム</title>
+<meta name="description" content="手術室の Windows PC で動く麻酔記録アプリ AIMS-ν の配布ページです。 / Download page for AIMS-ν, an anesthesia record application for Windows PCs in the operating room.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&family=Shippori+Mincho:wght@700&display=swap">
+<link rel="stylesheet" href="site.css">
+<script src="site.js" defer></script>
+</head>
+<body>
+<div class="wrap">
+
+<header class="top">
+  <a class="wordmark" href="./">AIMS-ν</a>
+  <div class="top-links">
+    <a href="changelog.html"><span data-l="ja">更新履歴</span><span data-l="en">Changelog</span></a>
+    <div class="lang-switch" role="group" aria-label="Language">
+      <button type="button" data-set-lang="ja" aria-pressed="true">日本語</button>
+      <button type="button" data-set-lang="en" aria-pressed="false">English</button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- ===== 日本語 ===== -->
+<article data-l="ja">
+  <h1 class="ja-phrase">手術中の記録を、<wbr>モニタから。</h1>
+  <p class="lede">AIMS-ν（アイムス・ニュー）は、手術室の Windows PC で動く麻酔記録のアプリです。生体情報モニタからバイタルと波形を取り込み、薬剤・輸液・イベントを画面の上で記録して、麻酔チャートの印刷や JSA PIMS 用の XML 出力まで行えます。</p>
+  <p>インターネットにつながずに動きます。文字の読み取りや AI の機能も含め、すべて院内の PC の中で完結します。</p>
+
+  <section class="get" aria-label="ダウンロード">
+    <div class="get-row">
+      <a class="button" href="https://github.com/aims-nu/aims-nu.github.io/releases/latest">ダウンロード</a>
+      <span class="get-meta"><span data-latest>最新版</span> · Windows 10 / 11（64bit）· 約 900 MB</span>
+    </div>
+    <p class="small muted get-note">ベータ版です。ダウンロードする前に、下の「使う前に」と<a href="legal/LICENSE.txt">使用許諾契約書</a>をお読みください。</p>
+  </section>
+
+  <h2>できること</h2>
+  <dl class="features">
+    <dt>モニタからの自動取り込み</dt>
+    <dd>日本光電（CSM-1502、BSM-6501）、Philips IntelliVue（MX550）とシリアル（RS-232C）でつなぎ、バイタルを自動で記録します。心電図・脳波・動脈圧などの波形も EDF で保存します。</dd>
+    <dt>記録</dt>
+    <dd>薬剤（ボーラス・持続投与）、輸液・輸血、出血量・尿量、イベントを、タイムラインのクリックやワンタッチのボタンで記録します。</dd>
+    <dt>予測薬剤濃度</dt>
+    <dd>プロポフォール・フェンタニル・レミフェンタニル・ロクロニウム・デクスメデトミジン・レミマゾラムの血中濃度・効果部位濃度の予測曲線を表示します（参考情報です）。</dd>
+    <dt>患者情報と術前・術後</dt>
+    <dd>術前患者リスト、術前評価、採血結果、術後回診、偶発症を入力できます。</dd>
+    <dt>出力</dt>
+    <dd>麻酔チャートの印刷・PDF、JSA PIMS 用の XML、研究用のバイタルデータ（匿名化）を出せます。</dd>
+    <dt>症例検索と集計</dt>
+    <dd>過去の症例を条件で探し、記述統計や群間比較を行えます。</dd>
+    <dt>複数の手術室で</dt>
+    <dd>院内の共有フォルダを使い、手術室の PC どうしで設定や症例を共有します。新しい版は共有フォルダに 1 回置くだけで、各 PC が起動するときに更新されます。</dd>
+    <dt>表示言語</dt>
+    <dd>日本語と英語。</dd>
+  </dl>
+
+  <h2>画面</h2>
+  <figure>
+    <img src="images/record.png" alt="麻酔の記録画面" width="1600" height="900" loading="lazy" onerror="this.outerHTML='&lt;div class=&quot;shot-missing&quot;&gt;画面の写真（準備中）&lt;/div&gt;'">
+    <figcaption>記録画面。グラフ・薬剤・輸液・イベントのドックを並べて使います。</figcaption>
+  </figure>
+
+  <h2>動作環境</h2>
+  <div class="table-scroll">
+  <table>
+    <tr><th>OS</th><td>Windows 10 / 11（64bit）。32bit 版・ARM 版の Windows、macOS には対応していません。</td></tr>
+    <tr><th>CPU</th><td>64bit（x64）2 コア以上（推奨 4 コア以上）</td></tr>
+    <tr><th>メモリ</th><td>8 GB 以上（推奨 16 GB 以上）</td></tr>
+    <tr><th>ストレージ</th><td>空き 5 GB 以上（推奨 10 GB 以上）</td></tr>
+    <tr><th>画面</th><td>1366 × 768 以上（推奨 1920 × 1080 以上）</td></tr>
+    <tr><th>モニタとの接続</th><td>RS-232C-USB 変換ケーブル（動作を確かめた型番は、アプリのマニュアル「機器のセットアップガイド」にあります）</td></tr>
+  </table>
+  </div>
+  <p class="small muted">.NET や Visual C++ 再頒布可能パッケージなどを別に入れる必要はありません。</p>
+
+  <h2>入れ方</h2>
+  <ol>
+    <li>上の「ダウンロード」から、いちばん新しい版の配布ファイルをダウンロードします。</li>
+    <li>ダウンロードしたファイルを右クリック →「プロパティ」→「全般」タブの下の<strong>「許可する」</strong>にチェックを入れてから展開します（入れないと、開くたびに Windows の警告が出ることがあります）。</li>
+    <li>展開したフォルダの <code>installer\installer.exe</code> を実行します（PC の管理者権限が要ります）。1 台で使うなら「スタンドアロン構成」、複数の手術室で使うなら「複数PC構成」を選びます。</li>
+    <li>アプリを開き、<strong>ヘルプ ▶ 操作マニュアル</strong>の「クイックスタートガイド」に沿って初期設定をします。</li>
+  </ol>
+  <p>詳しい使い方はアプリの中のマニュアルにあります。院内の情報システム部門に相談するときは、配布フォルダの「はじめにお読みください（導入チェックリスト）.html」をお使いください。</p>
+
+  <h2>使う前に</h2>
+  <div class="caution">
+    <p>AIMS-ν は、麻酔記録の作成を補助する記録・事務補助のツールです。<strong>医療機器プログラムとして認証されたものではありません。</strong></p>
+  </div>
+  <ul>
+    <li>表示される予測濃度・投与量・ナレッジベースの記載などは参考情報です。診療上の判断は、使う医療従事者の責任で行ってください。</li>
+    <li>記録の内容は、確定・保存の前に必ずご自身で確かめてください。</li>
+    <li>ベータ版です。実際の運用に使う前に十分に試し、データは定期的にバックアップしてください。</li>
+    <li>患者情報の取り扱いは、所属する施設の決まりに従ってください。</li>
+    <li>ほかの施設に紹介するときは、ファイルを渡さず、このページの URL を伝えてください（施設の中の PC に入れる・共有フォルダに置くのは自由です）。条件の全文は<a href="legal/LICENSE.txt">使用許諾契約書</a>にあります。</li>
+  </ul>
+
+  <h2>研究に使うとき</h2>
+  <p>AIMS-ν で得たデータや経験を研究・学会発表・論文などで公表するときは、AIMS-ν を使ったことと開発者名を書いてください。たとえば次のように書けます。</p>
+  <p class="cite">AIMS-ν（Hiroshi Makazu）https://aims-nu.github.io/</p>
+
+  <h2>ご意見・不具合のご連絡</h2>
+  <p>使ってみての感想、使い勝手のご意見、不具合のご報告を歓迎します。<a href="mailto:aims.nu.support@gmail.com">aims.nu.support@gmail.com</a> へメールでお知らせください。使っている版、どの画面で、何をしたら、どうなったかを書いていただけると助かります。</p>
+  <div class="caution">
+    <p><strong>患者さんの情報（氏名・ID・生年月日など）が写った画面や、症例のファイルは送らないでください。</strong>画面の写真を送るときは、患者情報の部分を隠してください。</p>
+  </div>
+</article>
+
+<!-- ===== English ===== -->
+<article data-l="en">
+  <h1>Anesthesia records, straight from the monitor.</h1>
+  <p class="lede">AIMS-ν is an anesthesia record application for Windows PCs in the operating room. It imports vital signs and waveforms from patient monitors, lets you record drugs, fluids and events on screen, and prints the anesthesia chart.</p>
+  <p>It runs without an internet connection. Everything, including text recognition and the AI features, stays on PCs inside your hospital.</p>
+
+  <section class="get" aria-label="Download">
+    <div class="get-row">
+      <a class="button" href="https://github.com/aims-nu/aims-nu.github.io/releases/latest">Download</a>
+      <span class="get-meta"><span data-latest>Latest version</span> · Windows 10 / 11 (64-bit) · about 900 MB</span>
+    </div>
+    <p class="small muted get-note">This is a beta version. Before downloading, please read "Before you use it" below and the <a href="legal/LICENSE_en.txt">License Agreement</a>.</p>
+  </section>
+
+  <h2>What it does</h2>
+  <dl class="features">
+    <dt>Automatic import from monitors</dt>
+    <dd>Connects to Nihon Kohden (CSM-1502, BSM-6501) and Philips IntelliVue (MX550) monitors over serial (RS-232C) and records vital signs automatically. Waveforms such as ECG, EEG and arterial pressure are saved as EDF files.</dd>
+    <dt>Recording</dt>
+    <dd>Record drugs (bolus and continuous infusion), fluids and blood products, blood loss and urine output, and events by clicking on the timeline or with one-touch buttons.</dd>
+    <dt>Predicted drug concentrations</dt>
+    <dd>Shows predicted plasma and effect-site concentration curves for propofol, fentanyl, remifentanil, rocuronium, dexmedetomidine and remimazolam (for reference only).</dd>
+    <dt>Patient information, before and after surgery</dt>
+    <dd>Preoperative patient list, preoperative assessment, blood test results, postoperative rounds and adverse events.</dd>
+    <dt>Output</dt>
+    <dd>Print the anesthesia chart or save it as PDF, and export anonymized vital sign data for research.</dd>
+    <dt>Case search and statistics</dt>
+    <dd>Search past cases by conditions, and run descriptive statistics and group comparisons.</dd>
+    <dt>Across operating rooms</dt>
+    <dd>Share settings and cases between operating room PCs through a shared folder on the hospital network. A new version only needs to be placed in the shared folder once; each PC updates itself at startup.</dd>
+    <dt>Display languages</dt>
+    <dd>Japanese and English.</dd>
+  </dl>
+
+  <h2>Screens</h2>
+  <figure>
+    <img src="images/record_en.png" alt="The anesthesia record screen" width="1600" height="900" loading="lazy" onerror="this.outerHTML='&lt;div class=&quot;shot-missing&quot;&gt;Screenshot coming soon&lt;/div&gt;'">
+    <figcaption>The record screen, with the graph, drug, fluid and event docks side by side.</figcaption>
+  </figure>
+
+  <h2>System requirements</h2>
+  <div class="table-scroll">
+  <table>
+    <tr><th>OS</th><td>Windows 10 / 11 (64-bit). 32-bit and ARM versions of Windows and macOS are not supported.</td></tr>
+    <tr><th>CPU</th><td>64-bit (x64), 2 cores or more (4 or more recommended)</td></tr>
+    <tr><th>Memory</th><td>8 GB or more (16 GB or more recommended)</td></tr>
+    <tr><th>Storage</th><td>5 GB free or more (10 GB or more recommended)</td></tr>
+    <tr><th>Screen</th><td>1366 × 768 or higher (1920 × 1080 or higher recommended)</td></tr>
+    <tr><th>Monitor connection</th><td>RS-232C-to-USB adapter cable (tested models are listed in "Equipment Setup Guide" in the in-app manual)</td></tr>
+  </table>
+  </div>
+  <p class="small muted">You do not need to install .NET, the Visual C++ Redistributable or any other runtime.</p>
+
+  <h2>Installing</h2>
+  <ol>
+    <li>Use "Download" above to get the distribution file of the latest version.</li>
+    <li>Right-click the downloaded file → "Properties" → on the "General" tab, check <strong>"Unblock"</strong> at the bottom, then extract it (otherwise Windows may warn you every time you open a program in it).</li>
+    <li>Run <code>installer\installer.exe</code> in the extracted folder (administrator rights on the PC are required). Choose "Standalone" for a single PC, or "Multiple PCs" for several operating rooms.</li>
+    <li>Open the application and follow "Getting Started (Quick Start Guide)" in <strong>Help ▶ User Manual</strong> to make the initial settings.</li>
+  </ol>
+  <p>Detailed instructions are in the manual inside the application. When you consult your hospital's IT department, "Installation Checklist (IT Department and Anesthesiology)" in the manual will help.</p>
+
+  <h2>Before you use it</h2>
+  <div class="caution">
+    <p>AIMS-ν is a recording and clerical support tool that helps create anesthesia records. <strong>It is not certified as a medical device program.</strong></p>
+  </div>
+  <ul>
+    <li>Predicted concentrations, doses, knowledge base content and other displayed information are for reference only. Clinical decisions are the responsibility of the healthcare professional using the software.</li>
+    <li>Always check the content of the record yourself before finalizing and saving it.</li>
+    <li>This is a beta version. Test it thoroughly before using it in actual practice, and back up your data regularly.</li>
+    <li>Handle patient information according to the rules of your facility.</li>
+    <li>When you introduce AIMS-ν to another facility, please share the URL of this page instead of the files (installing it on PCs within your facility or placing it in a shared folder is free). The full terms are in the <a href="legal/LICENSE_en.txt">License Agreement</a>.</li>
+  </ul>
+
+  <h2>Using it in research</h2>
+  <p>When you publish data or experience obtained with AIMS-ν in research, conference presentations or papers, please state that AIMS-ν was used and name the developer. For example:</p>
+  <p class="cite">AIMS-ν (Hiroshi Makazu) https://aims-nu.github.io/</p>
+
+  <h2>Feedback and bug reports</h2>
+  <p>We welcome your impressions, opinions on usability and bug reports. Please e-mail <a href="mailto:aims.nu.support@gmail.com">aims.nu.support@gmail.com</a>, including the version you use, which screen, what you did and what happened.</p>
+  <div class="caution">
+    <p><strong>Do not send screens showing patient information (name, ID, date of birth, etc.) or case files.</strong> When you send a picture of the screen, hide the patient information.</p>
+  </div>
+</article>
+
+</main>
+
+<footer>
+  <div>Copyright © 2025-2026 Hiroshi Makazu. All rights reserved.</div>
+  <div class="links">
+    <a href="legal/LICENSE.txt"><span data-l="ja">使用許諾契約書</span><span data-l="en">License (Japanese original)</span></a>
+    <a href="legal/LICENSE_en.txt"><span data-l="ja">License (English)</span><span data-l="en">License (English)</span></a>
+    <a href="legal/THIRD_PARTY_NOTICES.txt"><span data-l="ja">第三者のライセンス</span><span data-l="en">Third-party notices (Japanese)</span></a>
+    <a href="legal/THIRD_PARTY_NOTICES_en.txt"><span data-l="ja">Third-party notices (English)</span><span data-l="en">Third-party notices (English)</span></a>
+    <a href="changelog.html"><span data-l="ja">更新履歴</span><span data-l="en">Changelog</span></a>
+  </div>
+</footer>
+
+</div>
+</body>
+</html>

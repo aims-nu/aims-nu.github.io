@@ -4,7 +4,7 @@ AIMS-nu SOFTWARE LICENSE AGREEMENT
 
 Copyright (C) 2025-2026 Hiroshi Makazu. All rights reserved.
 
-Last revised: 20 September 2026
+Last revised: 27 November 2026
 
 This is an English translation provided for convenience only. In the
 event of any discrepancy between this translation and the Japanese
@@ -25,8 +25,10 @@ Agreement. If you do not agree, do not use the Software.
     the like) and accompanying documentation, but excludes the
     third-party software referred to in Article 8.
 1.2 "Licensed Institution" means the medical institution or other
-    organisation to which the Developer has granted the right to use
-    the Software and to which the Licensee belongs.
+    organisation that has obtained the Software from the official
+    distribution page (https://aims-nu.github.io/) or by any other
+    method approved by the Developer, and to which the Licensee
+    belongs.
 
 --------------------------------------------------------------------
 2. Copyright
@@ -51,6 +53,10 @@ Licensee a non-exclusive, non-transferable licence to:
     produced with the Software. Rights in such outputs belong to the
     Licensee or the Licensed Institution, and the Developer asserts
     no rights over them.
+3.4 When the Licensee publishes data or experience obtained with the
+    Software in research, conference presentations, papers or the
+    like, the Licensee shall endeavour to state that the Software
+    (AIMS-nu) was used and to name the Developer.
 
 --------------------------------------------------------------------
 4. Restrictions
@@ -59,7 +65,8 @@ Without the Developer's prior written consent (including by e-mail),
 the Licensee shall not:
 
 4.1 redistribute, transfer, lend, distribute, publicly transmit or
-    sublicense the Software to any third party;
+    sublicense the Software to any third party outside the Licensed
+    Institution;
 4.2 modify, adapt or create derivative works of the Software;
 4.3 reverse engineer, decompile or disassemble the Software, except
     as provided in Article 8.3 and except where expressly permitted
@@ -68,6 +75,10 @@ the Licensee shall not:
     contained in the Software;
 4.5 allow any third party outside the Licensed Institution to use
     the Software.
+
+When introducing the Software to another medical institution or
+organisation, please refer them to the official distribution page
+instead of giving them a copy.
 
 --------------------------------------------------------------------
 5. No Warranty
@@ -198,3 +209,4 @@ Contact
 --------------------------------------------------------------------
   Hiroshi Makazu
   aims.nu.support@gmail.com
+  Official distribution page: https://aims-nu.github.io/

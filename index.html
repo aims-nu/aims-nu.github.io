@@ -47,6 +47,8 @@
     <dd>日本光電（CSM-1502、BSM-6501）、Philips IntelliVue（MX550）とシリアル（RS-232C）でつなぎ、バイタルを自動で記録します。心電図・脳波・動脈圧などの波形も EDF で保存します。</dd>
     <dt>記録</dt>
     <dd>薬剤（ボーラス・持続投与）、輸液・輸血、出血量・尿量、イベントを、タイムラインのクリックやワンタッチのボタンで記録します。</dd>
+    <dt>音声入力（試験的）</dt>
+    <dd>ヘッドセットで「記録、挿管」「記録、フェンタ、100 マイクログラム」のように話すと、ネットにつながずに記録し、内容を読み上げます。使う施設だけ、下の「音声入力を使うとき」のモデルを置きます。</dd>
     <dt>予測薬剤濃度</dt>
     <dd>プロポフォール・フェンタニル・レミフェンタニル・ロクロニウム・デクスメデトミジン・レミマゾラムの血中濃度・効果部位濃度の予測曲線を表示します（参考情報です）。</dd>
     <dt>患者情報と術前・術後</dt>
@@ -88,6 +90,15 @@
     <li>アプリを開き、<strong>ヘルプ ▶ 操作マニュアル</strong>の「クイックスタートガイド」に沿って初期設定をします。</li>
   </ol>
   <p>詳しい使い方はアプリの中のマニュアルにあります。院内の情報システム部門に相談するときは、配布フォルダの「はじめにお読みください（導入チェックリスト）.html」をお使いください。</p>
+
+  <h2>音声入力を使うとき</h2>
+  <p>音声入力には音声認識のモデルが要ります。大きい（約 120 MB）ので本体とは別に配っています。使う施設だけダウンロードしてください。</p>
+  <ol>
+    <li><a href="https://github.com/aims-nu/aims-nu.github.io/releases/download/voice-model-1/AIMS-nu-voice-model-reazonspeech-k2-v2.zip">音声入力のモデル（zip）</a>をダウンロードし、上と同じように「許可する」にチェックを入れます。</li>
+    <li>音声入力を使う PC ごとに、AIMS-ν の入口のフォルダ（既定は <code>C:\AIMS\AIMS-nu</code>）で展開します。<code>C:\AIMS\AIMS-nu\voice</code> の中に 4 つのファイルができれば正しく置けています。</li>
+    <li>AIMS-ν を起動し直すと、記録画面の<strong>ファイル ▶ 音声入力</strong>が出ます（日本語の表示のとき、ゲスト以外の利用者が使えます）。</li>
+  </ol>
+  <p class="small muted">モデルは ReazonSpeech k2-v2（reazon-research）を k2-fsa が変換したもので、手を加えずに入れています。ライセンスは Apache License 2.0 で、全文と出どころは zip の中の LICENSE.txt・README.txt にあります。<br>SHA-256: <code>df301d1237c83fbd6dcf489edcdbdae1837f2b1796fb8d1b24820b3a8daa0821</code></p>
 
   <h2>使う前に</h2>
   <div class="caution">
@@ -132,6 +143,8 @@
     <dd>Connects to Nihon Kohden (CSM-1502, BSM-6501) and Philips IntelliVue (MX550) monitors over serial (RS-232C) and records vital signs automatically. Waveforms such as ECG, EEG and arterial pressure are saved as EDF files.</dd>
     <dt>Recording</dt>
     <dd>Record drugs (bolus and continuous infusion), fluids and blood products, blood loss and urine output, and events by clicking on the timeline or with one-touch buttons.</dd>
+    <dt>Voice input (experimental, Japanese display only)</dt>
+    <dd>Speak into a headset to record events and drugs without an internet connection. It works only when the display language is Japanese; the optional speech recognition model and how to set it up are described on the Japanese version of this page.</dd>
     <dt>Predicted drug concentrations</dt>
     <dd>Shows predicted plasma and effect-site concentration curves for propofol, fentanyl, remifentanil, rocuronium, dexmedetomidine and remimazolam (for reference only).</dd>
     <dt>Patient information, before and after surgery</dt>

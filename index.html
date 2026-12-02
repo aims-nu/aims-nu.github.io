@@ -48,7 +48,7 @@
     <dt>記録</dt>
     <dd>薬剤（ボーラス・持続投与）、輸液・輸血、出血量・尿量、イベントを、タイムラインのクリックやワンタッチのボタンで記録します。</dd>
     <dt>音声入力（試験的）</dt>
-    <dd>ヘッドセットで「記録、挿管」「記録、フェンタ、100 マイクログラム」のように話すと、ネットにつながずに記録し、内容を読み上げます。使う施設だけ、下の「音声入力を使うとき」のモデルを置きます。</dd>
+    <dd>ヘッドセットで「記録、挿管」「記録、フェンタ、100 マイクログラム」のように話すと、ネットにつながずに記録し、内容を読み上げます。使う施設だけ、下の「音声入力を使うとき」のモデルを置きます。読み上げの声は、部品を置けば VOICEVOX Nemo の声にもできます。</dd>
     <dt>予測薬剤濃度</dt>
     <dd>プロポフォール・フェンタニル・レミフェンタニル・ロクロニウム・デクスメデトミジン・レミマゾラムの血中濃度・効果部位濃度の予測曲線を表示します（参考情報です）。</dd>
     <dt>患者情報と術前・術後</dt>
@@ -100,6 +100,15 @@
   </ol>
   <p class="small muted">モデルは ReazonSpeech k2-v2（reazon-research）を k2-fsa が変換したもので、手を加えずに入れています。ライセンスは Apache License 2.0 で、全文と出どころは zip の中の LICENSE.txt・README.txt にあります。<br>SHA-256: <code>1097d885570df1a1c52894fc84604deb8ace718a36aba72f4f65f738d9d9273a</code></p>
 
+  <h2>読み上げの声を VOICEVOX Nemo にするとき</h2>
+  <p>音声入力で記録した内容の読み上げは、初めは Windows の声です。読み上げの部品（約 100 MB）を置くと、VOICEVOX Nemo の声（女声・男声）を選べます。使わない施設は置かなくてかまいません。AIMS-ν v0.1.7-beta.1 以降で使えます（試験的な機能）。</p>
+  <ol>
+    <li><a href="https://github.com/aims-nu/aims-nu.github.io/releases/download/voice-tts-1/AIMS-nu-voice-tts-voicevox-nemo.zip">読み上げの部品（zip）</a>をダウンロードし、上と同じように「許可する」にチェックを入れます。</li>
+    <li>読み上げを VOICEVOX にする PC ごとに、AIMS-ν の入口のフォルダ（既定は <code>C:\AIMS\AIMS-nu</code>）で展開します。<code>C:\AIMS\AIMS-nu\voice\voicevox</code> ができれば正しく置けています（上の音声入力のモデルも要ります）。</li>
+    <li>AIMS-ν を起動し直し、記録画面の<strong>ファイル ▶ 音声入力 ▶ 読み上げの声</strong>で「VOICEVOX Nemo 女声1」か「VOICEVOX Nemo 男声1」を選びます（利用者ごとに覚えます）。AIMS-ν は読み込む前に中のファイルを確かめ、合わないときや読み込み中は Windows の声で読み上げます。</li>
+  </ol>
+  <p class="small muted">音声: VOICEVOX Nemo（<a href="https://voicevox.hiroshiba.jp/nemo/term/">VOICEVOX Nemo 利用規約</a>）。中身は VOICEVOX CORE（MIT License）、VOICEVOX ONNX Runtime と VOICEVOX 音声モデル（それぞれの利用規約）、Open JTalk 辞書（修正 BSD ライセンス）で、AIMS-ν の部品として手を加えずに入れています。規約・ライセンスの全文と出どころは zip の中の README.txt と各フォルダにあります。<br>SHA-256: <code>3c1cd377dc0b4a4dd4aee005a04aa3d44f8cc74566cd54d60f7749c042598c39</code></p>
+
   <h2>使う前に</h2>
   <div class="caution">
     <p>AIMS-ν は、麻酔記録の作成を補助する記録・事務補助のツールです。<strong>医療機器プログラムとして認証されたものではありません。</strong></p>
@@ -148,7 +157,7 @@
     <dt>Recording</dt>
     <dd>Record drugs (bolus and continuous infusion), fluids and blood products, blood loss and urine output, and events by clicking on the timeline or with one-touch buttons.</dd>
     <dt>Voice input (experimental, Japanese display only)</dt>
-    <dd>Speak into a headset to record events and drugs without an internet connection. It works only when the display language is Japanese; the optional speech recognition model and how to set it up are described on the Japanese version of this page.</dd>
+    <dd>Speak into a headset to record events and drugs without an internet connection. It works only when the display language is Japanese; the optional speech recognition model and how to set it up are described on the Japanese version of this page. The read-back voice can also be VOICEVOX Nemo with an optional component.</dd>
     <dt>Predicted drug concentrations</dt>
     <dd>Shows predicted plasma and effect-site concentration curves for propofol, fentanyl, remifentanil, rocuronium, dexmedetomidine and remimazolam (for reference only).</dd>
     <dt>Patient information, before and after surgery</dt>

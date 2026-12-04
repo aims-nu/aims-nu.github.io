@@ -30,6 +30,24 @@
   <h1>更新履歴</h1>
   <p class="lede">各版で変わったことを、新しい版から順に載せます。</p>
   <section class="release">
+    <h2>0.1.7-beta2</h2>
+    <h3>追加機能</h3>
+    <ul>
+      <li>音声入力の読み上げの声に、VOICEVOX Nemo（女声・男声）を選べるようにしました（試験的。部品は配布サイトの別の zip です）。</li>
+      <li>記録画面の「診療科」メニューに「ログインユーザー登録…」を追加しました（管理者のみ）。set_or_config.exe を開かずにログインユーザーを登録できます。</li>
+      <li>操作マニュアルを、ブラウザではなくアプリの中の窓で開くようにしました（戻る・進む・目次・ページ内検索があります）。</li>
+      <li>症例リストの統計で、身長・体重・麻酔時間などが 0 の症例を除くようにしました（0 は未入力のため。列見出しの右クリックで切り替えられます）。</li>
+    </ul>
+    <h3>主な修正</h3>
+    <ul>
+      <li>スタンドアロン構成でインストールすると、共有データ用フォルダの中身が消えて起動できなかったのを直しました。0.1.7-beta.1 をスタンドアロン構成で入れた PC は、<code>C:\AIMS</code>・<code>%USERPROFILE%\.aims_nu</code>・デスクトップのショートカットを消してから入れ直してください。</li>
+      <li>setup.exe でアップデートするとき、最初に［新しい版を置く］が選ばれるようにしました。</li>
+      <li>「ヘルプ ▶ やりたいことを検索」で、質問に合う節が上に来るようにしました。</li>
+      <li>ログインユーザー管理で、ログイン中の人（自分を含む）の氏名・Role の変更と削除をできないようにしました。改名・削除した人の設定が、同期でほかの PC から戻ってくることもなくなりました。</li>
+      <li>ナレッジベースの AI の回答で、根拠の節は本文で引用したものだけを出すようにしました。AI が考えている途中の文が回答に混ざらないようにもしました。</li>
+    </ul>
+  </section>
+  <section class="release">
     <h2>0.1.7-beta.1</h2>
     <ul>
       <li>最初の配布版です。</li>
@@ -40,6 +58,24 @@
 <article data-l="en">
   <h1>Changelog</h1>
   <p class="lede">Changes in each version, newest first.</p>
+  <section class="release">
+    <h2>0.1.7-beta2</h2>
+    <h3>New features</h3>
+    <ul>
+      <li>For voice input read-back, you can now choose the VOICEVOX Nemo voices (female and male) (experimental; voice input works only in Japanese, and the component is a separate zip on the download site).</li>
+      <li>Added "Register Login Users…" to the Department menu of the recording screen (administrators only). You can register login users without opening set_or_config.exe.</li>
+      <li>The User Manual now opens in a window inside the application instead of a web browser (with Back, Forward, Contents and in-page search).</li>
+      <li>Statistics in the case list now exclude cases whose height, weight, anesthesia time, etc. are 0 (0 means not entered). You can turn this on or off by right-clicking a column header.</li>
+    </ul>
+    <h3>Main fixes</h3>
+    <ul>
+      <li>Fixed an issue where installing in the standalone configuration deleted the contents of the shared data folder, so the application could not start. If you installed 0.1.7-beta.1 in the standalone configuration, delete <code>C:\AIMS</code>, <code>%USERPROFILE%\.aims_nu</code> and the desktop shortcuts, then install again.</li>
+      <li>When updating with setup.exe, "Publish New Version" is now selected first.</li>
+      <li>Help ▶ Search the Manual now lists the sections that match your question higher.</li>
+      <li>In User Management, the name and role of a user who is logged in (including yourself) can no longer be changed or deleted. Settings of renamed or deleted users no longer come back from other PCs through synchronization.</li>
+      <li>In AI answers in the knowledge base, only the source sections cited in the answer are shown, and the AI's intermediate reasoning text no longer appears in the answer.</li>
+    </ul>
+  </section>
   <section class="release">
     <h2>0.1.7-beta.1</h2>
     <ul>

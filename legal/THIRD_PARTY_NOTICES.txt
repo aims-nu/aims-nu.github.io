@@ -3,7 +3,7 @@ AIMS-ν（AIMS-nu） 第三者ソフトウェアライセンス表示
 THIRD PARTY SOFTWARE NOTICES AND INFORMATION
 ========================================================================
 
-生成日: 2026-11-24
+生成日: 2026-12-17
 
 本ソフトウェアには、以下の第三者ソフトウェアが含まれています。
 これらは AIMS-ν の使用許諾契約書 (LICENSE.txt) ではなく、それぞれ
@@ -47,12 +47,14 @@ LGPLv3 は GNU 一般公衆利用許諾書 (GPLv3) を参照しています。�
   - chardet 5.2.0 ... GNU Lesser General Public License v2 or later (LGPLv2+)
   - cl-nagoya/ruri-v3-30m int8 ONNX 変換版 ... Apache License 2.0
   - click 8.5.0 ... BSD-3-Clause
+  - cloudpickle 3.1.3 ... BSD-3-Clause
   - colorama 0.4.6 ... BSD License
   - comtypes 1.4.16 ... MIT
   - contourpy 1.3.2 ... BSD License
   - cssselect2 0.8.0 ... BSD License
   - cycler 0.12.1 ... BSD License
   - defusedxml 0.7.1 ... Python Software Foundation License
+  - dtaidistance 2.5.1 ... Apache-2.0
   - et_xmlfile 2.0.0 ... MIT License
   - fastapi 0.128.0 ... MIT
   - filelock 3.32.5 ... MIT
@@ -66,6 +68,7 @@ LGPLv3 は GNU 一般公衆利用許諾書 (GPLv3) を参照しています。�
   - httpx 0.28.1 ... BSD License
   - huggingface_hub 1.29.0 ... Apache Software License
   - idna 3.11 ... BSD-3-Clause
+  - joblib 1.6.0 ... BSD-3-Clause
   - KaTeX 0.15.1 ... MIT License
   - kiwisolver 1.4.9 ... BSD License
   - llvmlite 0.46.0 ... BSD-2-Clause AND Apache-2.0 WITH LLVM-exception
@@ -73,6 +76,7 @@ LGPLv3 は GNU 一般公衆利用許諾書 (GPLv3) を参照しています。�
   - Markdown 3.10.1 ... BSD-3-Clause
   - matplotlib 3.10.7 ... Python Software Foundation License
   - matplotlib-fontja 1.1.0 ... MIT AND IPA
+  - narwhals 2.31.0 ... MIT
   - Noto Sans JP Variable ... SIL Open Font License 1.1
   - numba 0.64.0 ... BSD License
   - numpy 2.2.6 ... BSD License
@@ -104,12 +108,15 @@ LGPLv3 は GNU 一般公衆利用許諾書 (GPLv3) を参照しています。�
   - PyYAML 6.0.3 ... MIT License
   - rapidocr-onnxruntime 1.4.4 ... Apache-2.0
   - reportlab 4.2.5 ... BSD License
+  - scikit-learn 1.9.1 ... BSD-3-Clause
+  - scikit-learn-extra 0.3.1 ... OSI Approved
   - scipy 1.18.1 ... BSD License
   - shapely 2.1.2 ... BSD License
   - shiboken6 6.12.0 ... LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
   - six 1.17.0 ... MIT License
   - starlette 0.50.0 ... BSD-3-Clause
   - svglib 1.5.1 ... GNU Lesser General Public License v3 (LGPLv3)
+  - threadpoolctl 3.8.0 ... BSD-3-Clause
   - tinycss2 1.5.1 ... BSD License
   - tokenizers 0.23.1 ... Apache Software License
   - tqdm 4.70.0 ... MPL-2.0 AND MIT
@@ -1008,6 +1015,45 @@ NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
 SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ------------------------------------------------------------------------
+cloudpickle 3.1.3
+------------------------------------------------------------------------
+ライセンス: BSD-3-Clause
+入手先: https://github.com/cloudpipe/cloudpickle
+
+This module was extracted from the `cloud` package, developed by
+PiCloud, Inc.
+
+Copyright (c) 2015, Cloudpickle contributors.
+Copyright (c) 2012, Regents of the University of California.
+Copyright (c) 2009 PiCloud, Inc. http://www.picloud.com.
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions
+are met:
+    * Redistributions of source code must retain the above copyright
+      notice, this list of conditions and the following disclaimer.
+    * Redistributions in binary form must reproduce the above copyright
+      notice, this list of conditions and the following disclaimer in the
+      documentation and/or other materials provided with the distribution.
+    * Neither the name of the University of California, Berkeley nor the
+      names of its contributors may be used to endorse or promote
+      products derived from this software without specific prior written
+      permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+"AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED
+TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR
+PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
+LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+------------------------------------------------------------------------
 colorama 0.4.6
 ------------------------------------------------------------------------
 ライセンス: BSD License
@@ -1232,6 +1278,42 @@ products or services of Licensee, or any third party.
 8. By copying, installing or otherwise using Python, Licensee
 agrees to be bound by the terms and conditions of this License
 Agreement.
+
+------------------------------------------------------------------------
+dtaidistance 2.5.1
+------------------------------------------------------------------------
+ライセンス: Apache-2.0
+入手先: https://github.com/wannesm/dtaidistance
+
+DTAIDistance is written and maintained by Wannes Meert.
+
+Other contributors, listed alphabetically, are:
+
+* Aras Yurtman (KU Leuven)
+* Erlend Kvinge Jørgensen (Equanostic.com)
+* Gust Verbruggen (KU Leuven)
+* Hendrik Blockeel (KU Leuven)
+* HendrikHuel (github.com/HendrikHuel)
+* Jesse Davis (KU Leuven)
+* Killian Hendrickx (Siemens PLM Software, KU Leuven)
+* Lars Haalck (University of Münster)
+* Marco Rossi (github.com/m-rossi)
+* Pieter Robberechts (KU Leuven)
+* Toon Van Craenendonck (KU Leuven)
+
+Copyright 2016-2018 KU Leuven, DTAI Research Group
+
+    Licensed under the Apache License, Version 2.0 (the "License");
+    you may not use this file except in compliance with the License.
+    You may obtain a copy of the License at
+
+        http://www.apache.org/licenses/LICENSE-2.0
+
+    Unless required by applicable law or agreed to in writing, software
+    distributed under the License is distributed on an "AS IS" BASIS,
+    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+    See the License for the specific language governing permissions and
+    limitations under the License.
 
 ------------------------------------------------------------------------
 et_xmlfile 2.0.0
@@ -2850,6 +2932,42 @@ NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
 SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ------------------------------------------------------------------------
+joblib 1.6.0
+------------------------------------------------------------------------
+ライセンス: BSD-3-Clause
+入手先: https://joblib.readthedocs.io
+
+BSD 3-Clause License
+
+Copyright (c) 2008-2021, The joblib developers.
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+* Redistributions of source code must retain the above copyright notice, this
+  list of conditions and the following disclaimer.
+
+* Redistributions in binary form must reproduce the above copyright notice,
+  this list of conditions and the following disclaimer in the documentation
+  and/or other materials provided with the distribution.
+
+* Neither the name of the copyright holder nor the names of its
+  contributors may be used to endorse or promote products derived from
+  this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
+FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+------------------------------------------------------------------------
 KaTeX 0.15.1
 ------------------------------------------------------------------------
 ライセンス: MIT License
@@ -3434,6 +3552,34 @@ MIT License
 
 Copyright (c) 2018 uehara
 Copyright (c) 2024 ciffelia
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+------------------------------------------------------------------------
+narwhals 2.31.0
+------------------------------------------------------------------------
+ライセンス: MIT
+入手先: https://github.com/narwhals-dev/narwhals
+
+MIT License
+
+Copyright (c) 2024 to present, Marco Gorelli
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -11573,6 +11719,104 @@ reportlab 4.2.5
 #####################################################################################
 
 ------------------------------------------------------------------------
+scikit-learn 1.9.1
+------------------------------------------------------------------------
+ライセンス: BSD-3-Clause
+入手先: https://scikit-learn.org
+
+BSD 3-Clause License
+
+Copyright (c) 2007-2026 The scikit-learn developers.
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+* Redistributions of source code must retain the above copyright notice, this
+  list of conditions and the following disclaimer.
+
+* Redistributions in binary form must reproduce the above copyright notice,
+  this list of conditions and the following disclaimer in the documentation
+  and/or other materials provided with the distribution.
+
+* Neither the name of the copyright holder nor the names of its
+  contributors may be used to endorse or promote products derived from
+  this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
+FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+----
+
+This binary distribution of scikit-learn also bundles the following software:
+
+----
+
+Name: Microsoft Visual C++ Runtime Files
+Files: sklearn\.libs\*.dll
+Availability: https://learn.microsoft.com/en-us/visualstudio/releases/2015/2015-redistribution-vs
+
+Subject to the License Terms for the software, you may copy and distribute with your
+program any of the files within the following folder and its subfolders except as noted
+below. You may not modify these files.
+
+C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC\redist
+
+You may not distribute the contents of the following folders:
+
+C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC\redist\debug_nonredist
+C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC\redist\onecore\debug_nonredist
+
+Subject to the License Terms for the software, you may copy and distribute the following
+files with your program in your program’s application local folder or by deploying them
+into the Global Assembly Cache (GAC):
+
+VC\atlmfc\lib\mfcmifc80.dll
+VC\atlmfc\lib\amd64\mfcmifc80.dll
+
+------------------------------------------------------------------------
+scikit-learn-extra 0.3.1
+------------------------------------------------------------------------
+ライセンス: OSI Approved
+入手先: https://github.com/scikit-learn-contrib/scikit-learn-extra
+
+Copyright (c) 2016, scikit-learn-contrib contributors
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+* Redistributions of source code must retain the above copyright notice, this
+  list of conditions and the following disclaimer.
+
+* Redistributions in binary form must reproduce the above copyright notice,
+  this list of conditions and the following disclaimer in the documentation
+  and/or other materials provided with the distribution.
+
+* Neither the name of project-template nor the names of its
+  contributors may be used to endorse or promote products derived from
+  this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
+FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+------------------------------------------------------------------------
 scipy 1.18.1
 ------------------------------------------------------------------------
 ライセンス: BSD License
@@ -13320,6 +13564,37 @@ whether future versions of the GNU Lesser General Public License shall
 apply, that proxy's public statement of acceptance of any version is
 permanent authorization for you to choose that version for the
 Library.
+
+------------------------------------------------------------------------
+threadpoolctl 3.8.0
+------------------------------------------------------------------------
+ライセンス: BSD-3-Clause
+入手先: https://github.com/joblib/threadpoolctl
+
+Copyright (c) 2019, threadpoolctl contributors
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+    * Redistributions of source code must retain the above copyright notice,
+      this list of conditions and the following disclaimer.
+    * Redistributions in binary form must reproduce the above copyright
+      notice, this list of conditions and the following disclaimer in the
+      documentation and/or other materials provided with the distribution.
+    * Neither the name of copyright holder nor the names of its contributors
+      may be used to endorse or promote products derived from this software
+      without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE
+FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ------------------------------------------------------------------------
 tinycss2 1.5.1

@@ -30,6 +30,46 @@
   <h1>更新履歴</h1>
   <p class="lede">各版で変わったことを、新しい版から順に載せます。</p>
   <section class="release">
+    <h2>0.1.7-beta4</h2>
+    <h3>追加機能</h3>
+    <ul>
+      <li>看護師の PC などを「見る専用のPC」として入れられるようにしました。記録中の症例の一覧から症例を選んで記録の画面を見られ、出血量・尿量・患者情報・緊急イベントを入力できます。手術室の PC と同じく全室一括更新で更新できます。入れ方はインストール・アップデートマニュアル、使い方は症例リスト編の 13 章をご覧ください。</li>
+      <li>症例リストの列見出しの右クリックに「クラスター分析...」（k 平均法・k メドイド法・混合ガウスモデル）と「時系列クラスター分析...」（モニタの測定値や薬の濃度の経過の形で分けます。DTW 距離も選べます）を追加しました。結果の窓には、論文の「方法」の例文と文献も出ます。</li>
+      <li>症例リストの「列を足す」に、「麻酔方法」「検索の条件」（プリセットに当てはまるかを ○／× と値で出します）「区間に分ける...」「薬剤の量...」「基準からの時間...」を追加しました。足した列は群間の検定・図・クラスター分析に使え、ログインした人ごとに覚えます。</li>
+      <li>症例リストの詳細検索で探せることを増やしました。「使用薬剤」で薬剤を複数選ぶ・薬の種類（昇圧薬など）で探す、「時刻の前後」で持続投与の開始や薬の種類を選ぶ、「イベントの項目」でイベントの入力画面の値（術後酸素の流量、CV の深さなど）で探す、ができます。</li>
+      <li>検索のプリセットを「基本プリセット」（管理者が作り、全員に見えます）と「自分のプリセット」（作った本人だけに見えます）に分けました。今までのプリセットはすべて基本プリセットになります。</li>
+      <li>薬剤ドックの数字の単位を、利用者ごとに自分の画面だけ変えられるようにしました（レーン名の右クリック →「表示する単位」）。印刷は施設の既定の単位のままです。</li>
+      <li>セット管理と「薬剤を選択」の一覧で、セットを並べ替え、セットグループにまとめられるようにしました（並び順は利用者ごとです）。</li>
+      <li>イベントに「腸骨筋膜下ブロック」を追加しました。すでに使っている施設では「神経ブロック」タブに自動では出ないので、必要ならイベントパネルにボタンを足してください。</li>
+      <li>挿管の画面を並べ直し、「チューブのタイプ」にダブルルーメンチューブ・RAE チューブ・気管支ブロッカーチューブなどを追加しました。ダブルルーメンチューブで挿管したときは、種類で「経口挿管」を選びます。</li>
+      <li>ルート・動脈ライン挿入のゲージの「その他」に、数字（G）を入れられるようにしました。</li>
+      <li>術前患者リストの「一括登録」で、問診 Web の患者ファイル（JSON）も登録できるようにしました。術前患者リストのファイルメニュー（管理者のみ）にも「一括登録のフォルダの設定...」を追加しました。</li>
+      <li>患者 ID を、どの画面で入れても半角で保存するようにしました。</li>
+      <li>「範囲からセット登録」を開くと、すぐにイベントドックで開始と終了を続けて選べるようにしました。</li>
+      <li>操作マニュアルを、アプリのテーマ（ダーク／ライト）に合わせて表示するようにしました。</li>
+    </ul>
+    <h3>主な修正</h3>
+    <ul>
+      <li>全室一括更新で、操作した PC が手術室の一覧に載っていないと、その PC 自身が更新されなかったのを直しました。</li>
+      <li>モニタから初めて届く観血血圧の名前（PRESS など）があると、記録画面のグラフが進まなくなっていたのを直しました（記録の CSV には影響ありません）。</li>
+      <li>症例リストで、詳細検索で絞り込んだあとに並べ替えると、検索に当たらなかった症例が出ることがあったのを直しました（記述統計・群間の検定の対象もずれていました）。</li>
+      <li>症例リストの「空・短時間症例の整理」で、ほかの手術室の PC で記録した症例が候補に挙がらなかったのを直しました。読めない症例も候補に挙げるようにしました。</li>
+      <li>症例リストで、一時的に読めなかった症例が空の行のまま出続けることがあったのを直しました。</li>
+      <li>「記録中の画面を見る」で、記録中の PC の返事が遅れた入力（出血量など）が、記録されても見る側の画面に出なかったのを直しました。</li>
+      <li>術前評価で、既往歴の項目にチェックだけが入って詳細が空のとき、詳細の画面を開けなかったのを直しました。</li>
+      <li>術後酸素の流量の単位が「L/h」になっていた誤りを「L/min」に直しました。前の版で記録した症例も L/min で表示・印刷されます。</li>
+      <li>バゾプレシンの総投与量の単位を、小文字の「u」から「U」に直しました。</li>
+      <li>マニュアルとナレッジベースの窓で、スクロールが遅れてついてくるのを直しました。記録画面から開くナレッジベースの窓は、開いたまま記録画面を操作できるようにしました。</li>
+      <li>ナレッジベースと説明の文書の表の見た目をそろえ、ライト・ダークのどちらでも読める色にしました。</li>
+      <li>そのほか、画面の文字の切れや分かりにくい表示を直しました。</li>
+    </ul>
+    <h3>前の版から更新するときの注意</h3>
+    <ul>
+      <li>この版で保存した検索のプリセットのうち、薬剤の複数選択・薬の種類・イベントの項目などを使ったものは、前の版では読み込まれません。施設内のすべての PC を同じ版にそろえてください。</li>
+      <li>更新したあと最初に症例リストを開いたときは、すべての症例を読み直すため、いつもより時間がかかります。</li>
+    </ul>
+  </section>
+  <section class="release">
     <h2>0.1.7-beta2</h2>
     <h3>追加機能</h3>
     <ul>
@@ -58,6 +98,46 @@
 <article data-l="en">
   <h1>Changelog</h1>
   <p class="lede">Changes in each version, newest first.</p>
+  <section class="release">
+    <h2>0.1.7-beta4</h2>
+    <h3>New features</h3>
+    <ul>
+      <li>PCs such as nurses' PCs can now be installed as view-only PCs. On a view-only PC you choose a case from the list of cases being recorded, view its chart, and enter blood loss, urine output, patient information and emergency events. View-only PCs can be updated together with the operating room PCs by the all-room update. See the Installation and Update Manual for installing, and chapter 13 of the Case List manual for usage.</li>
+      <li>Added "Cluster Analysis..." (k-means, k-medoids, Gaussian mixture model) and "Time-Series Cluster Analysis..." (groups cases by the shape of the course of monitor values or drug concentrations; DTW distance is also available) to the right-click menu of the case list column headers. The result window also shows example text for the Methods section of a paper, with references.</li>
+      <li>Added "Anesthesia method", "Search Conditions" (shows whether each case matches a preset, as ○/× with values), "Divide into Bins...", "Drug Amount..." and "Time from Reference..." to "Add Column" in the case list. Added columns can be used for group comparison tests, charts and cluster analysis, and are remembered for each logged-in user.</li>
+      <li>Extended the advanced search of the case list. In "Drugs used" you can select several drugs or search by drug class (vasopressors, etc.); in "Timing (before / after)" you can choose the start of a continuous infusion or a drug class; and "Event items" searches by values entered in event screens (postoperative oxygen flow, CV depth, etc.).</li>
+      <li>Search presets are now divided into "Shared presets" (made by administrators, visible to everyone) and "My presets" (visible only to the user who made them). All existing presets become shared presets.</li>
+      <li>Each user can now change the units of the numbers in the Drugs dock on their own screen only (right-click the lane name → "Display units"). Printouts keep the facility's default units.</li>
+      <li>In Manage Sets and the "Select Drug" list, sets can now be reordered and gathered into set groups (the order is saved per user).</li>
+      <li>Added the event "Fascia Iliaca Block". At facilities already using AIMS-ν it does not appear in the "Nerve Block" tab automatically; add a button to the event panel if needed.</li>
+      <li>Rearranged the intubation screen and added double-lumen tubes, RAE tubes, bronchial blocker tubes and others to "Tube type". When intubating with a double-lumen tube, choose "Oral intubation" as the type.</li>
+      <li>A number (G) can now be entered for "Other" gauge in Line and Arterial Line Insertion.</li>
+      <li>"Bulk Register" in the Preoperative Patient List can now also register patient files (JSON) from the Medical Intake Web. "Bulk Registration Folder..." was also added to the File menu of the Preoperative Patient List (administrators only).</li>
+      <li>Patient IDs are now saved in half-width characters on every screen.</li>
+      <li>When "Register Set from Time Range" opens, you can now immediately pick the start and then the end in the event dock.</li>
+      <li>The User Manual is now shown in the application's theme (dark / light).</li>
+    </ul>
+    <h3>Main fixes</h3>
+    <ul>
+      <li>Fixed an issue where, in the all-room update, the PC running the update was not updated itself if it was not in the list of operating room PCs.</li>
+      <li>Fixed an issue where the chart on the recording screen stopped advancing when the monitor sent an invasive pressure name for the first time (such as PRESS). The recorded CSV was not affected.</li>
+      <li>Fixed an issue in the case list where sorting after narrowing down with the advanced search could show cases that did not match the search (the cases used for descriptive statistics and group comparison tests were also wrong).</li>
+      <li>Fixed an issue where "Clean Up Empty/Short Cases" in the case list did not list cases recorded on other operating room PCs. Cases that cannot be read are now also listed.</li>
+      <li>Fixed an issue in the case list where a case that temporarily could not be read kept appearing as an empty row.</li>
+      <li>Fixed an issue in "View Live Chart" where an entry (blood loss, etc.) for which the recording PC replied late did not appear on the viewing screen even after it was recorded.</li>
+      <li>Fixed an issue in the preoperative assessment where the details screen could not be opened when a past history item was checked but its details were empty.</li>
+      <li>Fixed the units of the postoperative oxygen flow, which were wrongly "L/h", to "L/min". Cases recorded with earlier versions are also displayed and printed in L/min.</li>
+      <li>Changed the unit of the total dose of vasopressin from lowercase "u" to "U".</li>
+      <li>Fixed delayed scrolling in the manual and knowledge base windows. The knowledge base window opened from the recording screen no longer blocks the recording screen while it is open.</li>
+      <li>Made the tables in the knowledge base and explanatory documents look the same, with colors readable in both light and dark themes.</li>
+      <li>Fixed other cut-off text and unclear displays.</li>
+    </ul>
+    <h3>Notes on updating from an earlier version</h3>
+    <ul>
+      <li>Search presets saved in this version that use multiple drugs, drug classes, event items, etc. cannot be read by earlier versions. Update all PCs in the facility to the same version.</li>
+      <li>The first time you open the case list after updating, all cases are read again, so it takes longer than usual.</li>
+    </ul>
+  </section>
   <section class="release">
     <h2>0.1.7-beta2</h2>
     <h3>New features</h3>
